@@ -4,8 +4,8 @@ A data pipeline that ingests weather data for any location using the
 [OpenWeatherMap One Call API 3.0](https://openweathermap.org/api/one-call-3) and loads it into DuckDB using [dlt](https://dlthub.com).
 
 Built as a companion to the **Pipeline To Insights** Substack series:
-- [Part 1 — API Fundamentals](https://pipelinetoinsights.substack.com)
-- [Part 2 — Pagination and Rate Limits](https://pipelinetoinsights.substack.com)
+- [Part 1 — API Fundamentals](https://pipeline2insights.substack.com/p/api-fundamentals-for-data-engineers-part-1)
+- [Part 2 — Pagination and Rate Limits](https://pipeline2insights.substack.com/p/api-fundamentals-part2-pagination-and-rate-limit)
 - [Part 3 — Building a Real Pipeline with dlt](https://pipelinetoinsights.substack.com)
 
 ---
